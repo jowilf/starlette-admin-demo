@@ -48,7 +48,7 @@ If you prefer to run the project locally instead:
 2. Create and activate a virtual environment:
 
    ```shell
-   uv venv --python 3.12
+   uv venv --python 3.13
    ```
 
 3. Sync dependencies:
