@@ -2433,7 +2433,7 @@ wheels = [
 
 [[package]]
 name = "starlette-admin"
-version = "1.0.3"
+version = "1.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "itsdangerous" },
@@ -2441,9 +2441,9 @@ dependencies = [
     { name = "python-multipart" },
     { name = "starlette" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/67/a4/371bcdf59c3863e0a780a8c619de722ff2830832d9c5a790af36bfb3532c/starlette_admin-1.0.3.tar.gz", hash = "sha256:d215614b85bcccdf57c02b9a3c0c64e21062b8166ec683f2636dfedc6f6ded76", size = 1260652, upload-time = "2026-10-24T08:44:50.715Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/53/b8bb8473f06428ceb27c820e77c6f3a2f1f72be9569d7b3dab35d63963d7/starlette_admin-1.0.4.tar.gz", hash = "sha256:f3736c1864c2b783f9d8d9f70026a3dbc1d98408d95420719d497c3f9246691e", size = 1261907, upload-time = "2026-11-22T22:57:59.706Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/13/37097152b35ac8bab1ada12477eb4212d8f707ecd52720b73bc0f40326e0/starlette_admin-1.0.3-py3-none-any.whl", hash = "sha256:c240c333afed8e6844e3a889dda177818043619d95aeb526052908671aadf7aa", size = 1388037, upload-time = "2026-10-24T08:44:49.197Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/5a/680621d5a7d723e8bcd70a54dbe85f63424a1531b409d15dfb001244fc13/starlette_admin-1.0.4-py3-none-any.whl", hash = "sha256:4b846275b0a234f82f55317c327eff2a9e795d11be3b9b824e998bc86eb756c6", size = 1390339, upload-time = "2026-11-22T22:57:57.83Z" },
 ]
 
 [package.optional-dependencies]
@@ -2493,7 +2493,7 @@ requires-dist = [
     { name = "redis", specifier = ">=8.1.0" },
     { name = "sqlalchemy", extras = ["asyncio"], specifier = ">=2.1" },
     { name = "sqlalchemy-searchable", specifier = ">=3.0.0" },
-    { name = "starlette-admin", extras = ["i18n", "pdf"], specifier = ">=1.0.3" },
+    { name = "starlette-admin", extras = ["i18n", "pdf"], specifier = ">=1.0.4" },
     { name = "tablib", extras = ["all"], specifier = ">=3.10.0" },
 ]
 
