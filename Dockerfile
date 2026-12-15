@@ -1,11 +1,11 @@
 ARG PYTHON_VERSION=3.13
-ARG UV_VERSION=0.13.9
+ARG UV_VERSION=0.13.15
 
 
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv
 
 
-FROM python:${PYTHON_VERSION}-slim-bookworm AS builder
+FROM python:${PYTHON_VERSION}-slim-trixie AS builder
 
 COPY --from=uv /uv /uvx /bin/
 
@@ -29,7 +29,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --frozen --no-dev
 
 
-FROM python:${PYTHON_VERSION}-slim-bookworm
+FROM python:${PYTHON_VERSION}-slim-trixie
 
 WORKDIR /app
 
